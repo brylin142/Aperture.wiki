@@ -21,4 +21,4 @@ Show Photo
 Album View
 * Album Index
 
-![Albums index](https://postimg.cc/image/xq13alg1z/)
+![Albums index](https://s15.postimg.cc/exp870jnv/albums_index.jpg)
