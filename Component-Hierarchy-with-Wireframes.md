@@ -1,1 +1,1 @@
-Flickr Component Heirarchy
+Flickr Component Hierarchy
