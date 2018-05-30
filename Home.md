@@ -5,7 +5,7 @@ Flickr Design Documents
 Flickr Live
 
 
-* MVP list
+* [MVP List](https://github.com/brylin142/Flickr-clone/wiki/MVP-List)
 
 * Component Hierarchy with Wireframes
 
