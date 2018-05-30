@@ -10,13 +10,19 @@ Session Form
 * Log In
 * Sign Up
 
+![Log In](https://s15.postimg.cc/9asv9ywp7/sign_in.jpg)
+
 Photos View
 * Photos Index
+
+![Photos Index](https://s15.postimg.cc/bfd8aug9n/photos_index.jpg)
 
 Show Photo
 * Photo show container
 * Comments
 * Tags
+
+![Photo Show](https://s15.postimg.cc/qo35oppej/photo_show.jpg)
 
 Album View
 * Album Index
