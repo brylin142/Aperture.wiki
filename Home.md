@@ -11,6 +11,6 @@ Flickr Live
 
 * [Sample State](https://github.com/brylin142/Flickr-clone/wiki/Sample-State)
 
-* Routes
+* [Routes](https://github.com/brylin142/Flickr-clone/wiki/Routes)
 
 * Schema
