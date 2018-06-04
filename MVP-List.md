@@ -1,4 +1,7 @@
 Flickr
+* User Auth
+* Heroku
+* Production README
 * Photos
 * Albums
 * Comments
