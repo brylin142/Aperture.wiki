@@ -1,12 +1,12 @@
 ## Frontend Routes
 
-`/login`
-`/signup`
-`/photos` - homepage
-`/photos/new` - upload a photo / create an album
-`/photos/:id` - show photo
-`/albums` - album index
-`/albums/:id` - show album
+* `/login`
+* `/signup`
+* `/photos` - homepage
+* `/photos/new` - upload a photo / create an album
+* `/photos/:id` - show photo
+* `/albums` - album index
+* `/albums/:id` - show album
 
 
 ## API Endpoints
