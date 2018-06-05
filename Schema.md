@@ -18,6 +18,10 @@
 > | `location`    | string    |                                |
 > | `user_id`     | integer   | not null, foreign key, indexed |
 > | `album_id`    | integer   | foreign key, indexed           |
+* user_id references users
+* index on user_id
+* album_id references albums
+* index on album_id
 
 ## `albums`
 > | column name | data type | details                        |
