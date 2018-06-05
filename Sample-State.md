@@ -1,4 +1,4 @@
-{
+```{
   entities: {
     photos: {
       24: {
@@ -52,4 +52,4 @@
     login: ["Incorrect username/password combination"]
   },
   session: { id: 57 }
-}
+}```
