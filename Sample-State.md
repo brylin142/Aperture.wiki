@@ -1,4 +1,5 @@
-```{
+```javascript
+{
   entities: {
     photos: {
       24: {
