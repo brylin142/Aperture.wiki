@@ -15,7 +15,7 @@
 POST /api/users - sign up
 
 
-photos
+### `photos`
 GET /api/photos - photos index
 GET /api/photos/:id - returns photo
 POST /api/photos - uploads a photo
@@ -23,16 +23,16 @@ PATCH /api/photos/:id - edit a photo
 DELETE /api/photos/:id - delete a photo
 
 
-albums
+### `albums`
 GET /api/albums - albums index
 GET /api/albums/:id - returns album
 
 
-comments
+### `comments`
 POST /api/comments - comment on a photo
 DELETE /api/comments - delete a comment
 
 
-tags
+### `tags`
 POST /api/tags - tag a photo
 DELETE /api/tags - delete a tag
