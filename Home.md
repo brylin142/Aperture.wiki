@@ -2,7 +2,7 @@ Welcome to the Flickr-clone wiki!
 
 Flickr Design Documents
 
-Flickr Live
+[Flickr Live Demo](https://github.com/brylin142/Flickr-clone/wiki)
 
 
 * [MVP List](https://github.com/brylin142/Flickr-clone/wiki/MVP-List)
