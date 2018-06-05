@@ -1,10 +1,10 @@
 Flickr Component Hierarchy
 
-General
-> App
-* Nav bar
-* Main page
-* Footer
+* Root
+  * App
+    * Nav bar
+    * Main page
+    * Footer
 
 ## Session
 * `Session FormContainer` + `SessionForm`
