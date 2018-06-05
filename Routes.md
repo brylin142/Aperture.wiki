@@ -12,27 +12,27 @@
 ## API Endpoints
 
 ### `users`
-`POST /api/users` - sign up
+* `POST /api/users` - sign up
 
 
 ### `photos`
-`GET /api/photos` - photos index
-`GET /api/photos/:id` - returns photo
-`POST /api/photos` - uploads a photo
-`PATCH /api/photos/:id` - edit a photo
-`DELETE /api/photos/:id` - delete a photo
+* `GET /api/photos` - photos index
+* `GET /api/photos/:id` - returns photo
+* `POST /api/photos` - uploads a photo
+* `PATCH /api/photos/:id` - edit a photo
+* `DELETE /api/photos/:id` - delete a photo
 
 
 ### `albums`
-`GET /api/albums` - albums index
-`GET /api/albums/:id` - returns album
+* `GET /api/albums` - albums index
+* `GET /api/albums/:id` - returns album
 
 
 ### `comments`
-`POST /api/comments` - comment on a photo
-`DELETE /api/comments` - delete a comment
+* `POST /api/comments` - comment on a photo
+* `DELETE /api/comments` - delete a comment
 
 
 ### `tags`
-`POST /api/tags` - tag a photo
-`DELETE /api/tags` - delete a tag
+* `POST /api/tags` - tag a photo
+* `DELETE /api/tags` - delete a tag
