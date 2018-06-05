@@ -13,6 +13,7 @@
 
 ### `users`
 * `POST /api/users` - sign up
+* `GET /api/users/:id` - returns user info
 
 
 ### `photos`
