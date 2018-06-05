@@ -6,9 +6,10 @@ General
 * Main page
 * Footer
 
-Session Form
-* Log In
-* Sign Up
+## Session
+* `Session FormContainer` + `SessionForm`
+* * Route: `/#/login` and `/#/signup`
+* * State: `errors.login`
 
 ![Log In](https://s15.postimg.cc/9asv9ywp7/sign_in.jpg)
 
