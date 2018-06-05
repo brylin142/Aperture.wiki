@@ -1,6 +1,6 @@
-Frontend Routes
+`Frontend Routes`
 
-\`/login`
+`/login`
 `/signup`
 `/photos` - homepage
 `/photos/new` - upload a photo / create an album
