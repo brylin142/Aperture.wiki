@@ -29,6 +29,8 @@
 > | `id`          | integer   | not null, primary key          |
 > | `title`       | string    | not null                       |
 > | `user_id`     | integer   | not null, foreign key, indexed |
+* user_id references users
+* index on user_id
 
 ## `comments`
 > | column name | data type | details                        |
@@ -37,6 +39,10 @@
 > | `body`        | text      | not null                       |
 > | `user_id`     | integer   | not null, foreign key, indexed |
 > | `photo_id`    | integer   | not null, foreign key, indexed |
+* user_id references users
+* index on user_id
+* photo_id references users
+* index on photo_id
 
 ## `tags`
 > | column name | data type | details                        |
@@ -44,3 +50,5 @@
 > | `id`          | integer   | not null, primary key          |
 > | `label`       | string    | not null                       |
 > | `photo_id`    | integer   | not null, foreign key, indexed |
+* photo_id references users
+* index on photo_id
