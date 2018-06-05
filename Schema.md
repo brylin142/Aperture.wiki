@@ -22,6 +22,7 @@
 * index on user_id
 * album_id references albums
 * index on album_id
+* index on [:title, :user_id], unique: true
 
 ## `albums`
 > | column name | data type | details                        |
@@ -31,6 +32,7 @@
 > | `user_id`     | integer   | not null, foreign key, indexed |
 * user_id references users
 * index on user_id
+* index on [:title, :user_id], unique: true
 
 ## `comments`
 > | column name | data type | details                        |
@@ -52,3 +54,4 @@
 > | `photo_id`    | integer   | not null, foreign key, indexed |
 * photo_id references users
 * index on photo_id
+* index on [:id, :photo_id], unique: true
