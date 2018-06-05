@@ -1,7 +1,7 @@
 # Schema Information
 
 **users**
-> | column name     | data type | details                   |
+> | `column name`     | data type | details                   |
 > |-----------------|-----------|---------------------------|
 > | id              | integer   | not null, primary key     |
 > | username        | integer   | not null, indexed, unique |
