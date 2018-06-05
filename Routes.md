@@ -1,4 +1,4 @@
-Frontend Routes
+## Frontend Routes
 
 `/login`
 `/signup`
@@ -9,9 +9,9 @@ Frontend Routes
 `/albums/:id` - show album
 
 
-API Endpoints
+## API Endpoints
 
-users
+### `users`
 POST /api/users - sign up
 
 
