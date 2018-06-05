@@ -8,33 +8,33 @@
 > | `password_digest` | string    | not null                  |
 > | `session_token`   | string    | not null, indexed, unique |
 
-**photos**
+`photos`
 > | column name | data type | details                        |
 > |-------------|-----------|--------------------------------|
-> | id          | integer   | not null, primary key          |
-> | title       | string    | not null                       |
-> | location    | string    |                                |
-> | user_id     | integer   | not null, foreign key, indexed |
-> | album_id    | integer   | foreign key, indexed           |
+> | `id`          | integer   | not null, primary key          |
+> | `title`       | string    | not null                       |
+> | `location`    | string    |                                |
+> | `user_id`     | integer   | not null, foreign key, indexed |
+> | `album_id`    | integer   | foreign key, indexed           |
 
-**albums**
+`albums`
 > | column name | data type | details                        |
 > |-------------|-----------|--------------------------------|
-> | id          | integer   | not null, primary key          |
-> | title       | string    | not null                       |
-> | user_id     | integer   | not null, foreign key, indexed |
+> | `id`          | integer   | not null, primary key          |
+> | `title`       | string    | not null                       |
+> | `user_id`     | integer   | not null, foreign key, indexed |
 
-**comments**
+`comments`
 > | column name | data type | details                        |
 > |-------------|-----------|--------------------------------|
-> | id          | integer   | not null, primary key          |
-> | body        | text      | not null                       |
-> | user_id     | integer   | not null, foreign key, indexed |
-> | photo_id    | integer   | not null, foreign key, indexed |
+> | `id`          | integer   | not null, primary key          |
+> | `body`        | text      | not null                       |
+> | `user_id`     | integer   | not null, foreign key, indexed |
+> | `photo_id`    | integer   | not null, foreign key, indexed |
 
-**tags**
+`tags`
 > | column name | data type | details                        |
 > |-------------|-----------|--------------------------------|
-> | id          | integer   | not null, primary key          |
-> | label       | string    | not null                       |
-> | photo_id    | integer   | not null, foreign key, indexed |
+> | `id`          | integer   | not null, primary key          |
+> | `label`       | string    | not null                       |
+> | `photo_id`    | integer   | not null, foreign key, indexed |
