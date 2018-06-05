@@ -26,6 +26,9 @@
 ### `albums`
 * `GET /api/albums` - albums index
 * `GET /api/albums/:id` - returns album
+* `POST /api/albums` - uploads a album
+* `PATCH /api/albums/:id` - edit an album
+* `DELETE /api/albums/:id` - delete an album
 
 
 ### `comments`
