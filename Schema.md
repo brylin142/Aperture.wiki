@@ -15,14 +15,14 @@
 > |-------------|-----------|--------------------------------|
 > | `id`          | integer   | not null, primary key          |
 > | `title`       | string    | not null                       |
-> | `location`    | string    |                                |
+> | `description`    | string    |                                |
 > | `user_id`     | integer   | not null, foreign key, indexed |
 > | `album_id`    | integer   | foreign key, indexed           |
-* user_id references users
-* index on user_id
-* album_id references albums
-* index on album_id
-* index on [:title, :user_id], unique: true
+* `user_id` references `users`
+* index on `user_id`
+* `album_id` references `albums`
+* index on `album_id`
+* index on `[:title, :user_id], unique: true`
 
 ## `albums`
 > | column name | data type | details                        |
@@ -30,9 +30,9 @@
 > | `id`          | integer   | not null, primary key          |
 > | `title`       | string    | not null                       |
 > | `user_id`     | integer   | not null, foreign key, indexed |
-* user_id references users
-* index on user_id
-* index on [:title, :user_id], unique: true
+* `user_id` references `users`
+* index on `user_id`
+* index on `[:title, :user_id], unique: true`
 
 ## `comments`
 > | column name | data type | details                        |
@@ -41,10 +41,10 @@
 > | `body`        | text      | not null                       |
 > | `user_id`     | integer   | not null, foreign key, indexed |
 > | `photo_id`    | integer   | not null, foreign key, indexed |
-* user_id references users
-* index on user_id
-* photo_id references users
-* index on photo_id
+* `user_id` references `users`
+* index on `user_id`
+* `photo_id` references `users`
+* index on `photo_id`
 
 ## `tags`
 > | column name | data type | details                        |
@@ -52,6 +52,6 @@
 > | `id`          | integer   | not null, primary key          |
 > | `label`       | string    | not null                       |
 > | `photo_id`    | integer   | not null, foreign key, indexed |
-* photo_id references users
-* index on photo_id
-* index on [:id, :photo_id], unique: true
+* `photo_id` references `users`
+* index on `photo_id`
+* index on `[:id, :photo_id], unique: true`
