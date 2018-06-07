@@ -38,6 +38,17 @@
 * index on `user_id`
 * index on `[:title, :user_id], unique: true`
 
+## `albums_photo`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `photo_id`    | integer   | not null, foreign key, indexed |
+| `album_id`    | integer   | not null, foreign key, indexed |
+* `photo_id` references `photos`
+* index on `photo_id`
+* `album_id` references `albums`
+* index on `album_id`
+
 ## `comments`
 > | column name | data type | details                        |
 > |-------------|-----------|--------------------------------|
