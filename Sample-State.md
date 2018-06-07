@@ -12,7 +12,7 @@
         id: 17,
         title: "bridges",
         userId: 5,
-        img_url: "http://www.imgur.com/c98234753b8g62v.jpg
+        img_url: "http://www.imgur.com/c98234753b8g62v.jpg"
       }
     }
     users: {
@@ -22,7 +22,7 @@
         email: "coolguy4@gmail.com",
         first_name: "jerry",
         last_name: "gergich",
-        img_url: "img_url: "http://www.imgur.com/98uv2983kaas.jpg
+        img_url: "img_url: "http://www.imgur.com/98uv2983kaas.jpg"
       },
       12: {
         id: 12,
