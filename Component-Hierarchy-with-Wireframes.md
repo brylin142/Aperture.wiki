@@ -13,12 +13,12 @@
 
 ![Log In](https://s15.postimg.cc/9asv9ywp7/sign_in.jpg)
 
-* PhotoIndexContainer + PhotoIndex
-  * Route: /#/dashboard
-  * State: photos, users
+* `PhotoIndexContainer` + `PhotoIndex`
+  * Route: `/#/dashboard`
+  * State: `photos`, `users`
   * Components:
-    * PhotoIndexItem
-    * State: photos[:id], users[:id]
+    * `PhotoIndexItem`
+    * State: `photos[:id]`, `users[:id]`
 
 ![Photos Index](https://s15.postimg.cc/bfd8aug9n/photos_index.jpg)
 
