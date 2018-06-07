@@ -6,7 +6,7 @@
         id: 24,
         title: "night sky",
         userId: 12,
-        img_url: "http://www.imgur.com/vu09s8d.jpg
+        img_url: "http://www.imgur.com/vu09s8d.jpg"
       },
       17: {
         id: 17,
