@@ -38,7 +38,7 @@
 * index on `user_id`
 * index on `[:title, :user_id], unique: true`
 
-## `albums_photo`
+## `album_photos`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
