@@ -3,25 +3,25 @@
 ## `users`
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| username        | integer   | not null, indexed, unique |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| email           | string    | not null                  |
-| first_name      | string    | not null                  |
-| last_name       | string    | not null                  |
-| img_url         | string    |                           |
+| `id`              | integer   | not null, primary key     |
+| `username`        | integer   | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `email`           | string    | not null                  |
+| `first_name`      | string    | not null                  |
+| `last_name`       | string    | not null                  |
+| `img_url`         | string    |                           |
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
 ## `photos`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| title       | string    | not null                       |
-| description | string    |                                |
-| user_id     | integer   | not null, foreign key, indexed |
-| img_url     | string    | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `description` | string    |                                |
+| `user_id`     | integer   | not null, foreign key, indexed |
+| `img_url`     | string    | not null                       |
 * `user_id` references `users`
 * index on `user_id`
 * `album_id` references `albums`
