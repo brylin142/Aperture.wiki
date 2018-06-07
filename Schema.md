@@ -15,13 +15,13 @@
 * index on `session_token, unique: true`
 
 ## `photos`
-> | column name | data type | details                        |
-> |-------------|-----------|--------------------------------|
-> | `id`          | integer   | not null, primary key          |
-> | `title`       | string    | not null                       |
-> | `description`    | string    |                                |
-> | `user_id`     | integer   | not null, foreign key, indexed |
-> | `album_id`    | integer   | foreign key, indexed           |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| description | string    |                                |
+| user_id     | integer   | not null, foreign key, indexed |
+| img_url     | string    | not null                       |
 * `user_id` references `users`
 * index on `user_id`
 * `album_id` references `albums`
