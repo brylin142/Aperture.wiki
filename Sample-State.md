@@ -6,13 +6,11 @@
         id: 24,
         title: "night sky",
         userId: 12,
-        albumId: 6
       },
       17: {
         id: 17,
         title: "bridges",
         userId: 5,
-        albumId: 3
       }
     }
     users: {
@@ -35,6 +33,18 @@
         id: 6,
         title: "scenery",
         userId: 12
+      }
+    }
+    album_photos: {
+      2: {
+        id: 2,
+        photo_id: 17,
+        album_id: 3
+      }
+      4: {
+        id: 4,
+        photo_id: 24,
+        album_id: 6
       }
     }
     comments: {
