@@ -2,7 +2,7 @@ Welcome to the Flickr-clone wiki!
 
 Flickr Design Documents
 
-[Flickr Live Demo](https://github.com/brylin142/Flickr-clone/wiki)
+[Flickr Live Demo](https://aperture-go.herokuapp.com/#/)
 
 
 * [MVP List](https://github.com/brylin142/Flickr-clone/wiki/MVP-List)
