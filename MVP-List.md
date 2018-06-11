@@ -6,7 +6,7 @@ Flickr clone is a photo sharing website where users can explore photos and album
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (upload photos / comment on photos)
 ### 3. Photos (2 days)
-* Logged in users can upload photos
+* Logged in users can create photos
 * Users can view photos
 * Logged in users can edit existing photos
 ### 4. Albums (1 day)
