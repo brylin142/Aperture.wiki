@@ -1,4 +1,4 @@
-Welcome to the Flickr-clone wiki!
+Welcome to the Aperture wiki!
 
 [Aperture Live Demo](https://aperture-go.herokuapp.com/#/)
 
