@@ -1,4 +1,4 @@
-### Welcome to the Aperture wiki!
+## Welcome to the Aperture wiki!
 
 [Aperture Live Demo](https://aperture-go.herokuapp.com/#/)
 
